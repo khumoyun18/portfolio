@@ -1,0 +1,58 @@
+﻿<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xumoyun Sharipjanovning portfoliosi">
+  <meta name="theme-color" content="#101417">
+  <title>Xumoyun Sharipjanov — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="translations.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="bosh">
+  <header class="wrap">
+    <a class="brand" href="#/" data-page="home"><b aria-hidden="true">xs<span>.</span></b> Xumoyun Sharipjanov</a>
+    <nav aria-label="Asosiy menyu" data-label="nav">
+      <a href="#/about" data-page="about" data-t="about">Men haqimda</a>
+      <a href="#/projects" data-page="projects" data-t="projects">Loyihalar</a>
+      <a href="#/achievements" data-page="achievements" data-t="achievements">Yutuqlar</a>
+      <a href="https://github.com/khumoyun18" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <div class="languages" role="group" aria-label="Til" data-label="language">
+      <button data-lang="uz" aria-label="O‘zbekcha">UZ</button>
+      <button data-lang="en" aria-label="English">EN</button>
+      <button data-lang="fr" aria-label="Français">FR</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div class="intro">
+        <p class="eyebrow"><i></i><span data-t="role">Frontend dasturchi</span></p>
+        <h1>Xumoyun<br><em>Sharipjanov</em><span>.</span></h1>
+        <p class="lead" data-profile="intro"></p>
+        <a class="button" data-page="projects" href="#/projects" data-t="seeProjects">Loyihalarimni ko‘rish</a>
+      </div>
+      <figure><div class="art"><canvas id="knot" role="img" data-label="art"></canvas></div><figcaption>JavaScript <span aria-hidden="true">/</span> Canvas 2D</figcaption></figure>
+    </section>
+    <section id="projects" class="section">
+      <h2 data-t="projects">Loyihalar</h2>
+      <div class="projects"></div>
+    </section>
+    <section id="achievements" class="section">
+      <h2 data-t="achievements">Yutuqlar</h2><div class="timeline"></div>
+    </section>
+    <section id="about" class="section">
+      <h2 data-t="about">Men haqimda</h2>
+      <div class="about-grid">
+        <article><p data-profile="education"></p><ul class="tags" data-label="tools"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul></article>
+        <article><h3 data-t="goal">Ta’lim maqsadim</h3><p data-profile="goal"></p></article>
+      </div>
+    </section>
+    <noscript>Portfolio · Xumoyun Sharipjanov · <a href="https://github.com/khumoyun18">GitHub</a></noscript>
+  </main>
+  <footer class="wrap"><b>Xumoyun Sharipjanov</b><button class="to-top" type="button" data-t="top">Yuqoriga</button></footer>
+  <dialog id="document-view"><form method="dialog"><button aria-label="Yopish / Close / Fermer">×</button></form><img alt=""></dialog>
+</body>
+</html>
