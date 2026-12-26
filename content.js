@@ -19,6 +19,26 @@ window.portfolioContent = {
   "projects": [
     {
       "title": {
+        "uz": "Pagewise",
+        "en": "Pagewise",
+        "fr": "Pagewise"
+      },
+      "description": {
+        "uz": "TCF, DELF, IELTS va SAT imtihonlariga tayyorgarlik uchun kundalik yaratdim. Unda har bir bo‘lim bo‘yicha natijalarni yozib borish, imtihon sanasigacha mashg‘ulotlarni rejalash va bajarilgan vazifalarni belgilash mumkin.",
+        "en": "I built a study planner for TCF, DELF, IELTS and SAT. Learners can record scores by section, plan daily practice up to their exam date and mark sessions as complete.",
+        "fr": "J’ai créé un carnet de préparation au TCF, au DELF, à l’IELTS et au SAT. On peut y suivre ses résultats par épreuve, planifier ses séances jusqu’à la date de l’examen et cocher les tâches terminées."
+      },
+      "tags": [
+        "React",
+        "Node.js",
+        "SQLite"
+      ],
+      "image": "assets/pagewise.png",
+      "repository": "https://github.com/khumoyun18/Pagewise",
+      "demo": ""
+    },
+    {
+      "title": {
         "uz": "NBU",
         "en": "NBU",
         "fr": "NBU"
