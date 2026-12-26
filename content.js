@@ -39,26 +39,6 @@ window.portfolioContent = {
     },
     {
       "title": {
-        "uz": "NBU",
-        "en": "NBU",
-        "fr": "NBU"
-      },
-      "description": {
-        "uz": "NBU saytining valyuta ayirboshlash sahifasini qayta yaratdim. Unda sakkizta valyuta bo‘yicha kurslar jadvali va summani so‘mga yoki xorijiy valyutaga aylantiruvchi konvertor bor.",
-        "en": "I recreated NBU’s currency exchange page with an eight-currency rate table and a converter between Uzbek soʻm and foreign currencies.",
-        "fr": "J’ai reproduit la page de change de NBU avec un tableau de huit devises et un convertisseur entre le soum ouzbek et plusieurs monnaies étrangères."
-      },
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "image": "assets/nbu.jpg",
-      "repository": "https://github.com/khumoyun18/project1",
-      "demo": "https://my-nbu.vercel.app/"
-    },
-    {
-      "title": {
         "uz": "Flora di Milano",
         "en": "Flora di Milano",
         "fr": "Flora di Milano"
