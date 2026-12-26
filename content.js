@@ -35,7 +35,7 @@ window.portfolioContent = {
       ],
       "image": "assets/pagewise.png",
       "repository": "https://github.com/khumoyun18/Pagewise",
-      "demo": ""
+      "demo": "https://pagewise-jade.vercel.app/"
     },
     {
       "title": {
